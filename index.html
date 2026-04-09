@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probably the best beer in the world - Carlsberg</title>
+    <!-- Modern Font: Inter and a Display Serif for Heritage -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Age Gate Modal -->
+    <div id="age-gate" class="modal-overlay">
+        <div class="modal-content glass">
+            <h2>Welcome</h2>
+            <p>Are you of legal drinking age in your country of residence?</p>
+            <div class="btn-group">
+                <button id="btn-yes" class="btn primary">Yes</button>
+                <button id="btn-no" class="btn secondary">No</button>
+            </div>
+            <p class="age-error" id="age-error">You must be of legal drinking age to enter.</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="logo">Carlsberg</div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#heritage">Heritage</a>
+            <a href="#brews">Our Brews</a>
+            <a href="#product-details">Products</a>
+            <a href="#sustainability">Sustainability</a>
+            <a href="#career">Careers</a>
+        </div>
+        <button class="menu-btn">Menu</button>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg" style="background-image: url('hero.png');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">PROBABLY THE BEST BEER IN THE WORLD</h1>
+                <p class="hero-subtitle">Crafted with passion since 1847.</p>
+                <a href="#brews" class="btn primary glow">Discover Our Brews</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll down</p>
+            </div>
+        </section>
+
+        <!-- Heritage Section -->
+        <section id="heritage" class="heritage-section">
+            <div class="heritage-container">
+                <div class="heritage-text">
+                    <h2 class="section-heading">A Legacy Matured <span>Over Time</span></h2>
+                    <p class="lead-text">Founded by J.C. Jacobsen in 1847, our pursuit of better beer has been
+                        continuous.</p>
+                    <p>It's not just about brewing; it's about art, science, and the relentless quest for perfection.
+                        From purifying yeast with pure cultures to setting the global standard for modern lagers, our
+                        heritage is poured into every glass.</p>
+                </div>
+                <div class="heritage-image parallax-img">
+                    <img src="heritage.png" alt="Historic Carlsberg Brewery">
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Carousel Section -->
+        <section id="brews" class="brews-section">
+            <h2 class="section-heading centered">Our Signature <span>Brews</span></h2>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <!-- Product 1 -->
+                    <div class="product-card tilt-card">
+                        <div class="card-bg"></div>
+                        <img src="bottle.png" alt="Carlsberg Danish Pilsner" class="product-img">
+                        <div class="product-info">
+                            <h3>Danish Pilsner</h3>
+                            <p>Crisp, refreshing, and perfectly balanced.</p>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card tilt-card">
+                        <div class="card-bg"></div>
+                        <img src="bottle.png" alt="Carlsberg Export" class="product-img"
+                            style="filter: hue-rotate(20deg) brightness(1.2);">
+                        <div class="product-info">
+                            <h3>Carlsberg Export</h3>
+                            <p>A premium lager with a smooth, malty flavor.</p>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card tilt-card">
+                        <div class="card-bg"></div>
+                        <img src="bottle.png" alt="Elephant Beer" class="product-img" style="filter: sepia(0.5);">
+                        <div class="product-info">
+                            <h3>Elephant Beer</h3>
+                            <p>A strong, robust brew with complex character.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Product List Section -->
+        <section id="product-details" class="product-details-section">
+            <div class="details-container">
+                <h2 class="section-heading centered">Detailing Our <span>Masterpieces</span></h2>
+                <div class="product-list">
+                    <!-- Product Item 1 -->
+                    <div class="product-list-item">
+                        <div class="product-list-img">
+                            <img src="bottle.png" alt="Carlsberg Danish Pilsner">
+                        </div>
+                        <div class="product-list-text">
+                            <h3>Carlsberg Danish Pilsner</h3>
+                            <p class="abv"><strong>ABV:</strong> 5.0% (Varies by market)</p>
+                            <p class="notes"><strong>Tasting Notes:</strong> A balance of grain and mild floral/citrus
+                                hop notes. A crisp, light-to-medium body with a clean, dry finish and a moderate,
+                                pleasant bitterness.</p>
+                            <p>The flagship beer. Known globally for its balanced, crisp, and refreshing profile.</p>
+                        </div>
+                    </div>
+                    <!-- Product Item 2 -->
+                    <div class="product-list-item">
+                        <div class="product-list-img">
+                            <img src="bottle.png" style="filter: hue-rotate(20deg) brightness(1.2);"
+                                alt="Carlsberg Special Brew">
+                        </div>
+                        <div class="product-list-text">
+                            <h3>Carlsberg Special Brew</h3>
+                            <p class="abv"><strong>ABV:</strong> 7.5% - 8.8%</p>
+                            <p class="notes"><strong>Tasting Notes:</strong> Complex, slightly sweet, and warming notes.
+                                Full-bodied.</p>
+                            <p>Originally brewed to commemorate Winston Churchill. A premium, high-alcohol strong lager
+                                with a rich heritage.</p>
+                        </div>
+                    </div>
+                    <!-- Product Item 3 -->
+                    <div class="product-list-item">
+                        <div class="product-list-img">
+                            <img src="bottle.png" style="filter: sepia(0.5);" alt="Carlsberg Elephant">
+                        </div>
+                        <div class="product-list-text">
+                            <h3>Carlsberg Elephant</h3>
+                            <p class="abv"><strong>ABV:</strong> 7.0% - 8.0%</p>
+                            <p class="notes"><strong>Tasting Notes:</strong> Intense, rich flavor profile with malty
+                                sweetness and a firm bitterness.</p>
+                            <p>A true Carlsberg classic, Elephant beer is a strong, full-bodied lager that packs a punch
+                                with complex character.</p>
+                        </div>
+                    </div>
+                    <!-- Product Item 4 -->
+                    <div class="product-list-item">
+                        <div class="product-list-img">
+                            <img src="bottle.png" style="filter: grayscale(1);" alt="Carlsberg 0.0">
+                        </div>
+                        <div class="product-list-text">
+                            <h3>Carlsberg 0.0</h3>
+                            <p class="abv"><strong>ABV:</strong> 0.0%</p>
+                            <p class="notes"><strong>Tasting Notes:</strong> Refreshing, crisp with the characteristic
+                                taste of the standard pilsner but zero alcohol.</p>
+                            <p>The perfect alcohol-free alternative for those wanting the great Carlsberg taste at any
+                                occasion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sustainability Section -->
+        <section id="sustainability" class="sustainability-section">
+            <div class="sustain-content">
+                <h2 class="section-heading">Together Towards <span>ZERO</span></h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="0">0</div>
+                        <p>Carbon footprint at our breweries by 2030</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="0">0</div>
+                        <p>Water waste in brewing processes by 2030</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="100">0</div>
+                        <p>% responsibly sourced agricultural raw materials</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Section -->
+        <section id="career" class="career-section">
+            <div class="career-overlay"></div>
+            <div class="career-container">
+                <div class="career-content">
+                    <h2 class="section-heading">Join The <span>Brewery</span></h2>
+                    <p class="lead-text">Thirsting for a new challenge? Discover a world of opportunities at Carlsberg
+                        Group.</p>
+                    <p>We are always looking for passionate individuals who want to craft the future of brewing. Whether
+                        you are an expert brewer, a marketing genius, or an innovative engineer, there's a place for you
+                        to make a difference.</p>
+                    <div class="career-stats">
+                        <div class="c-stat">
+                            <h4 class="c-number">40,000+</h4>
+                            <span>Employees Globally</span>
+                        </div>
+                        <div class="c-stat">
+                            <h4 class="c-number">150+</h4>
+                            <span>Markets Served</span>
+                        </div>
+                        <div class="c-stat">
+                            <h4 class="c-number">140</h4>
+                            <span>Beverage Brands</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn primary glow" style="margin-top: 2rem;">Explore Open Roles</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Carlsberg</div>
+            <p>Enjoy Responsibly. Do not share with anyone under the legal drinking age.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Libraries for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+
+    <!-- Custom Vanilla JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
